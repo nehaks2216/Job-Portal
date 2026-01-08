@@ -14,7 +14,7 @@ load_dotenv(find_dotenv(usecwd=True))
 def _get_database_url() -> str:
     url = os.getenv("APPLICATION_DATABASE_URL") or os.getenv("DATABASE_URL")
     if not url:
-        url = "postgresql+asyncpg://postgres:bavaguru12@localhost:5432/job_listing_db"
+        url = "postgresql+asyncpg://postgres:SQLdata%40pass@localhost:5433/job_portal"
     return url
 
 
